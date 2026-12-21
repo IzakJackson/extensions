@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "extension": "53-degrees",
+  "base": null,
+  "pr": {
+    "number": 35664,
+    "url": "https://github.com/raycast/extensions/pull/35664",
+    "monorepoCommit": "ef2af2f28311198683b6e7492e3fb9538fa56ef8",
+    "forkHead": "88917fe2dd3c2dd19ec961632dbd8b180e3697d6"
+  },
+  "released": null,
+  "pendingRelease": null
+}
