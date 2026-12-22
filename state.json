@@ -1,13 +1,16 @@
 {
   "version": 1,
   "extension": "53-degrees",
-  "base": null,
-  "pr": {
-    "number": 35664,
-    "url": "https://github.com/raycast/extensions/pull/35664",
+  "base": "0fdefd51e845445d358200b3b57b60b79a891341",
+  "pr": null,
+  "released": {
     "monorepoCommit": "875db7d408f17ad5a36897f863a91416b88c9849",
-    "forkHead": "0fdefd51e845445d358200b3b57b60b79a891341"
+    "pr": 35664,
+    "mergedAt": "2026-12-22T17:59:20Z"
   },
-  "released": null,
-  "pendingRelease": null
+  "pendingRelease": {
+    "base": "af006ab036700bb729ea1ee7ae87c89455a01de9^",
+    "head": "875db7d408f17ad5a36897f863a91416b88c9849",
+    "storePr": "https://github.com/raycast/extensions/pull/35664"
+  }
 }
